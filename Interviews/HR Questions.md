@@ -364,3 +364,31 @@ release sans anticipation
 - Expérience dans des environnements internationaux.
     
 - Curiosité technique, même en dehors du travail.
+
+# Pourquoi Margo
+MARGO a été créé en 2005. Au début, l'entreprise s'est surtout concentrée sur la finance de marché : le trading, les différents services des salles de marché et la gestion des risques, avec des systèmes très importants où il ne faut pas d'erreur. Ensuite, elle a élargi ses domaines à la data, au cloud, à l'IA et au développement logiciel. Elle est présente notamment à Paris, Londres et Varsovie. Ce qui se démarque chez vous, c'est que vous êtes très spécialisés et très exigeants sur le plan technique, pour des systèmes complexes où il faut être fiable et rapide.
+
+Ce qui m'intéresse chez Margo, c'est surtout le positionnement sur des projets notamment dans la finance. Je cherche justement à poursuivre dans cet environnement. Et aussi le modèle de conseil m'intéresse aussi parce qu'il permet potentiellement de travailler sur plusieurs environnements 
+ 
+ 
+ 
+#  SALAIRE 
+Aujourd’hui, je suis surtout intéressé par le projet, le contexte finance de marché et la possibilité de construire UN  projet de mobilité vers la France. Concernant la rémunération, compte tenu de mon expérience  FOCNTIELLE ET TECHNIQUE, je me positionnerais autour de 48–52K€ brut annuel. Après, je reste ouvert à discuter en fonction du poste, des responsabilités et du package global.
+
+--- votre minimum.
+
+Je préfère raisonner en termes de cohérence globale du package plutôt que de fixer un minimum 
+
+# Grands Defis de project
+complexité focntionelle, grand voluem de données, des servicesd qui ne sont pas scalable comme l'Assigner
+# Projet Ideal :
+finance de marché  + challenges , tehcniques , derniére technologie , opentelemtry , cloud 
+
+# **Quel est votre projet d'immigration en France ?**
+
+C'est un projet auquel je réfléchis depuis quelque temps. Après cinq ans d'expérience professionnelle au Maroc, dont près de trois ans en finance de marché, j'aimerais donner un nouvel élan à ma carrière en France.
+Comme je l'ai expliqué, la France offre un écosystème particulièrement intéressant dans mon domaine, avec une grande diversité de projets et de perspectives d'évolution.
+
+ Mon objectif n'est pas simplement de venir travailler en France pendant quelques années, mais plutôt de m'y installer durablement et d'y construire la suite de ma carrière, aussi bien sur le plan professionnel que personnel.
+
+Je me suis également renseigné sur les démarches administratives liées à cette mobilité, et je suis conscient des différentes étapes nécessaires pour concrétiser ce projet.

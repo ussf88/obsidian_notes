@@ -126,7 +126,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "monitor",
+                "query": "",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -239,22 +239,24 @@
       "daily-notes:Open today's daily note": false,
       "templates:Insert template": false,
       "command-palette:Open command palette": false,
-      "bases:Create new base": false
+      "bases:Create new base": false,
+      "github-sync:Sync with Remote": false
     }
   },
   "active": "64ef089f7c1053ed",
   "lastOpenFiles": [
+    "Interviews/Prez.md",
+    "Interviews/Performance.md",
+    "Interviews/Finance de Marché.md",
+    "Interviews/HR Questions.md",
     "Learning/Financing terminology.md",
     "Learning/Investment Banking FR.md",
-    "Interviews/Finance de Marché.md",
     "assets/Pasted image 20261212135200.png",
     "Learning/Fin Collat.md",
     "Learning/Investment Banking.md",
     "Learning/Fundamentals of Backend.md",
     "Learning/Stack VS Heap - FR.md",
     "Learning/Stack VS Heap.md",
-    "Interviews/HR Questions.md",
-    "Interviews/Performance.md",
     "Interviews",
     "assets/Pasted image 20261127001056.png",
     "assets/Pasted image 20261127000641.png",

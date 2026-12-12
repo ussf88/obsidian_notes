@@ -117,3 +117,55 @@ La taille du bump est définie par les méthodologies de calcul, les quants, les
 - hedging coverture contre les risque eventuelles
 - ne pas faire tourner le moteur de risque à chaque move de données de marché/indictauer de risque
 - Les sensibilités peuvent être calculées au niveau du deal, puis agrégées à différents niveaux : Book, Desk, Business Line ou Groupe.
+
+# P&l
+## 1 les Bases
+- Le P&L représente le profit ou la perte généré par un trade, une position ou un portefeuille sur une période donnée.
+- Il peut être calculé sur différentes périodes :
+
+	- **Daily P&L** : profit ou perte de la journée.
+	    
+	- **MTD (Month-to-Date)** : depuis le début du mois.
+	    
+	- **YTD (Year-to-Date)** : depuis le début de l'année.
+	    
+	- **Intraday P&L** : évolution du P&L au cours de la journée.
+	
+- Dans le cas le plus simple, on compare la valorisation (determiné par un pricing engine) d'une position entre deux dates.
+- En pratique pour le calcul de P&l, il faut également prendre en compte :
+	
+	- Les nouvelles transactions.
+	- Les Cash Flows : coupons, dividendes, primes, paiements d'intérêts, etc.
+
+Une formule économique simplifiée plus générale est :
+
+$$P\&L = MtM_J - MtM_{J-1} + CashFlows_{nets}$$
+
+- Le P&L peut être calculé au niveau du deal, puis agrégé à différents niveaux de la hiérarchie bancaire (deal,protfeuille,gop,business line)
+## 2. P&L Explain (P&L Attribution)
+Le **P&L Explain** consiste à décomposer le P&L en différentes contributions afin d'identifier les causes des profits et des pertes.
+Imaginons qu'un trader constate ce matin que son portefeuille a perdu 100 000 €.
+
+Il souhaite savoir pourquoi :
+
+- Est-ce à cause de la baisse des actions ?
+    
+- Est-ce à cause de la variation des taux d'intérêt ?
+    
+- Est-ce à cause de la volatilité ?
+    
+- Est-ce à cause des taux de change ?
+    
+- Est-ce à cause de nouvelles transactions ?
+- 
+### **Unexplained P&L**
+
+C'est la partie du P&L que les méthodes d'explication n'ont pas réussi à attribuer à une cause identifiée.
+$$P\&L_{unexplained} = P\&L  - P\&L_{explain}$$
+-  **le P&L peut être calculé sans les sensibilités**, en comparant les valorisations et les flux financiers.
+
+- En revanche, les sensibilités permettent notamment d'expliquer les variations du P&L liées au marché.
+- on calcule le p&l explain par facteur de risque , pour avoir une contribution , 
+- $$
+\boxed{P\&L_{\text{facteur}} \approx \text{Sensibilité}_{J-1} \times \text{Variation}_{\text{facteur}}}
+$$
