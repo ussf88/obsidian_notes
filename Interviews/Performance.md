@@ -127,3 +127,5 @@ Les index alignés facilitent également le **Partition Switching**.
 | Consulter les données d'une période  | Partitioning               |
 | Calculer le P&L d'un mois            | Partitioning + Columnstore |
 | Archiver les anciennes données       | Partitioning + Truncate    |
+
+# Tests

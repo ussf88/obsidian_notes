@@ -13,3 +13,15 @@ Avant Société Générale, j'ai travaillé pendant un peu plus de deux ans chez
 J'ai débuté ma carrière chez Adelphatech en tant que développeur full-stack .NET et Flutter.
 
 Aujourd'hui, je souhaite poursuivre ma carrière en France. Je recherche principalement des opportunités en finance de marché pour approfondir mes compétences aussi bien techniques que fonctionnelles.
+
+
+# Q? :
+Est-ce que vous recrutez principalement sur profil ou sur mission ?
+Comment se passe le positionnement des consultants sur les différentes missions ?
+- « Comment se passe généralement la période entre l'intégration dans l'entreprise et le début de la première mission ? »
+    
+- « Est-ce que vous avez des projets internes sur lesquels les consultants peuvent intervenir pendant les périodes d'intercontrat ? »
+- Avez-vous l'habitude de recruter des profils résidant à l'étranger ? »
+    
+- « Comment accompagnez-vous les candidats dans les démarches administratives liées à leur mobilité internationale ? »
+- « Quelles sont les prochaines étapes du processus de recrutement ? »
