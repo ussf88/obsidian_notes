@@ -1,0 +1,20 @@
+- Bonjour, je m’appelle **Youssef**, je suis **ingénieur logiciel .NET** avec environ **quatre ans d’expérience**.
+- Pour ce qui est de ma formation, j’ai fait mes **classes préparatoires à Taza** en maths et physique, puis j’ai intégré l’**ENSIAS** à Rabat, où j’ai obtenu mon **diplôme d’ingénieur d’État en informatique**, spécialité **Web et Mobile**.
+- C’est là que j’ai acquis de bonnes bases en **développement logiciel** et en **conception d’applications**, et que j’ai commencé à m’intéresser aux technologies **.NET** et à la **data**.
+- chez Adelpha ,
+- L’objectif était d’améliorer la **fiabilité**, la **sécurité**, et la **rapidité des livraisons**.
+- Ensuite, j’ai travaillé chez **Adelphatech**, à Rabat, sur une **application mobile Flutter** autour du concept **BOGO — “buy one, get one”**.
+- Les **restaurants** pouvaient publier leurs offres, et les **clients** consulter les promotions, générer un **voucher** et le **réclamer** directement sur place.
+- Je m’occupais de la **connexion avec les APIs REST**, de la **validation des bons côté serveur**, et de l’**intégration de Stripe** pour les paiements.
+- On a aussi travaillé sur la **gestion hors ligne** pour que l’app reste fluide même sans connexion.
+- C’était une bonne expérience pour mieux comprendre les **échanges front–back** et la **sécurité des paiements** dans une app mobile.
+- Avant ça, j’ai travaillé pour une entreprise **maroco-américaine basée à Boston et Casablanca**, **RAINA / Acentium**.
+- C’est une société spécialisée dans les **solutions de monitoring** d’infrastructure — matériel, serveurs, VMs et cloud — avec **agrégation des données** et **tableaux de bord temps réel**.
+- J’ai participé à l’**intégration de nouvelles sources de données**, comme **NetApp**, et au développement de **dashboards et graphiques en React/D3.js**.
+- On a aussi fait une **migration vers une version LTS de .NET Core**, mis en place la **gestion des secrets avec Azure Key Vault**, la **conteneurisation Docker**, et des **déploiements automatisés sur Azure DevOps**.
+. Actuellement, je travaille chez **Société Générale Africa Technologies & Services**, une filiale de la **Société Générale CIB France**, à Casablanca.
+- Mon équipe développe un **framework interne en .NET** qui permet de **planifier et d’exécuter des jobs**, avec une **DSL en XML** pour décrire les workflows.
+- Le projet intègre des **données de risques depuis plusieurs systèmes**, calcule des **indicateurs internes**, les enrichit via un **data warehouse SQL Server**, puis alimente des **cubes SSAS** utilisés par d’autres équipes dans le monde.
+- On traite des **volumes très importants** — autour d’un **milliard de valeurs par jour ouvré** sur une **centaine de métriques risques** — via une **ETL scalable en C#/.NET**, et on expose aussi des **APIs REST et GraphQL**.
+- On travaille en extension avec l'équipe de Paris,
+- De mon côté, je travaille sur la **qualité et l’industrialisation** : **pipelines CI/CD avec TeamCity**, **monitoring via Grafana**, et **bonnes pratiques de déploiement** pour garder un système fiable et observable.

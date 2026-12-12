@@ -1,0 +1,9 @@
+{
+  "remoteURL": "https://github.com/ussf88/obsidian_notes.git",
+  "gitLocation": "",
+  "syncinterval": 0,
+  "isSyncOnLoad": true,
+  "checkStatusOnLoad": true,
+  "noticeLevel": "ALL",
+  "showSyncSuccessNotice": true
+}
