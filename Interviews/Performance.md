@@ -129,3 +129,5 @@ Les index alignés facilitent également le **Partition Switching**.
 | Archiver les anciennes données       | Partitioning + Truncate    |
 
 # Tests
+# agilité scurm po 
+# fin collat

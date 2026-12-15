@@ -2,11 +2,11 @@ Bonjour, je m'appelle Youssef El Faquir. Je suis ingénieur d'État en informati
 
 Je suis spécialisé en C#/.NET, avec plus de cinq ans d'expérience, dont près de trois ans en finance de marché.
 
-Actuellement, je travaille chez Société Générale GSO, une filiale du groupe au Maroc, que j'ai rejointe en mars 2024. Nous travaillons en extension de l'équipe parisienne, au sein du département GBTO, dans l'unité XRM (Cross Risk Metrics).
+Actuellement, je travaille chez Société Générale GSC, une filiale du groupe au Maroc, que j'ai rejointe en mars 2024. Nous travaillons en extension avec l'équipe parisienne, au sein du département GBTO
 
-Je travaille sur une application appelée FAR, une plateforme ETL qui centralise les analyses de risques, les valorisations et les Market Data, et qui prend également en charge le calcul du P&L et du P&L Explain. Nos principaux utilisateurs sont les TDA, qui exploitent ces données pour suivre les risques et couvrir les positions de marché. Nous avons également un périmètre Financing, sur lequel j'ai été référent technique, dont les utilisateurs sont principalement les équipes Middle Office et Risk chargées du suivi des financements collatéralisés du groupe.
+Je travaille sur une application appelée FAR, une plateforme ETL qui centralise les analyses de risques, les valorisations et les Market Data, et qui prend également en charge le calcul du P&L et du P&L Explain. Nos principaux utilisateurs sont les Traders/TDA, qui exploitent ces données pour suivre les risques et hedger/couvrir les positions de marché. Nous avons également un périmètre Financing, sur lequel j'ai été référent technique, dont les utilisateurs sont principalement les équipes Middle Office et Risk chargées du suivi des financements collatéralisés du groupe.
 
-C'est un système assez critique qui intègre environ quatre milliards de valeurs par jour et couvre les activités FIC, EQD et Financing en Europe, en Asie et en Amérique, avec des SLA stricts sur la disponibilité des données avant l'ouverture des marchés. On a donc de forts enjeux de performance, de disponibilité et de scalabilité.
+C'est un système assez critique qui intègre environ quatre milliards de valeurs par jour et couvre les activités FIC, EQD et Financing en Europe, en Asie et en Amérique, avec des SLA stricts sur la disponibilité des données On a donc de forts enjeux de performance, de disponibilité et de scalabilité.
 
 Avant Société Générale, j'ai travaillé pendant un peu plus de deux ans chez RAINA Solutions, avec une équipe internationale anglophone basée aux États-Unis, sur une plateforme de supervision des infrastructures informatiques en environnement multicloud. J'intervenais aussi bien sur le back-end en .NET que sur le front-end en React.
 

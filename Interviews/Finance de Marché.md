@@ -1,6 +1,6 @@
 # Offices 
 ## **Front Office (FO)**
-
+rappoprt de l'aregtn , genere de revenu
 Négociation, trading, gestion des positions et génération de revenus.
 
 Traders · Sales · Structurers
@@ -169,3 +169,27 @@ $$P\&L_{unexplained} = P\&L  - P\&L_{explain}$$
 - $$
 \boxed{P\&L_{\text{facteur}} \approx \text{Sensibilité}_{J-1} \times \text{Variation}_{\text{facteur}}}
 $$
+# Fin Collat
+## Qu'est-ce que le financement collatéralisé ?
+
+- Le finance collateral consiste à preter de l'aregent  en fournissant des actifs en garantie appelé (collatéral) afin de réduire le risque du prêteur.
+- Si la contrepartie fait défaut, le détenteur du collatéral peut le vendre ou le conserver pour 
+- Le haircut, Un haircut est le pourcentage déduit de la valeur de marché du collatéral.
+- la finance collateral couvre aussi les expositiosn dans different produit derivée , si le counterpartie te doit quand le marché bouge il doit deposé un collateral 
+- type de produit de la finance collateral :
+	- Rpeo :
+		- Un repo est un produit de financement collatéralisé dans lequel une partie :
+			1. vend des titres pour recevoir du cash ;
+			2. s'engage à racheter les mêmes titres, ou des titres équivalents, plus tard ;
+			3. les rachète pour un montant légèrement supérieur.
+	- Securities Lending : l'emprunteur veut emprunter des titres, pas de l'argent.
+	- Margin Lending :  une banque prête de l'argent à un client pour qu'il puisse acheter ou détenir des titres.
+	- Dérives : ( les swaps comme interset rate swap ou total return swap)
+		- initial margine : Échangée au jour 1 (début de l'opération).
+		- variation margin : Échangée de manière récurrente, chaque jour.
+	- CMV = amoritizng facteur * nominal * prix
+	- Cash at risk = max(pret-cmv,0)
+	- Haircut fourni par les backends
+	- Holdign ratio = quantité detenue / Quantity en circulation dans le marché
+- Stress Test : mesurer le Cash at Risk dans des conditions de marché dégradées pour des catrgoie de counterparties 
+- Notre application catégorise les titres utilisés comme collatéraux, puis calcule l'impact d'un choc de prix de collateral Les équipes Risk récupèrent ensuite ces indicateurs pour les agréger au niveau des contreparties et calculer le stress test global.

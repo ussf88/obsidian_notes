@@ -1,0 +1,34 @@
+# CLR
+- ![[Pasted image 20261214221056.png]]
+- A Common Language Runtime (CLR) provides essential runtime services such as automatic memory management and exception handling. (The word “common” refers to the fact that the same runtime can be shared by other managed program ming languages, such as F#, Visual Basic, and Managed C++.) C# is called a managed language because it compiles source code into managed code, which is represented in Intermediate Language (IL). The CLR converts the IL into the native code of the machine, such as X64 or X86, usually just prior to execution. This is referred to as Just-in-Time (JIT) compilation.
+- Base Class Library A CLR always ships with a set of assemblies called a Base Class Library (BCL). A BCL provides core functionality to programmers, such as collections, input/out put, text processing, XML/JSON handling, networking, encryption, interop, con currency, and parallel programming
+- Runtime = CLR+BCL + Application layer(for web or desktop...)
+- static class = all memebrs are static can't be instatited 
+- The predefined Numeric  types in C# are as follows:
+	- Signed integer (sbyte, short, int, long)
+	- Unsigned integer (byte, ushort, uint, ulong) 
+	- Real number (float, double, decimal) 
+	- ![[Pasted image 20261214225414.png]]
+	- Integral type conversions are implicit when the destination type can represent every possible value of the source type. Otherwise, an explicit conversion is required;
+	- integral type / integral type always = integral type ( remiander elminitaed)
+	- Overflow :
+		- At runtime, arithmetic operations on integral types can overflow. By default, this happens silently—no exception is thrown, and the result exhibits “wraparound” behavior
+		- The checked operator instructs the runtime to generate an OverflowException rather than overflowing silently when an integral-type expression or statement exceeds the arithmetic limits of that type. The checked operator affects expressions with the ++, −−, +, − (binary and unary), *, /, and explicit conversion operators between integral types
+		- ![[Pasted image 20261214232439.png]]
+	- Decimal 
+		- decimal is useful for financial computations and values that are “human-made"
+		- ![[Pasted image 20261214232821.png]]
+- Indices 
+	- Indices let you refer to elements relative to the end of an array, with the ^ operator. ^1 refers to the last element, ^2 refers to the second-to-last element
+- Ranges : let you “slice” an array by using the .. operator
+	-  [..i] => untill indice i exlusive
+	- [i..] => starting indice i inclusive
+	- [i..j] => froim indice i inclusive to indice j exlucisve
+- Arrays 
+	- Rectangular : n by m matrix int [ , ] arr = new int [a , b];
+	- jagged Arrays : an array of arrays , can have different sizes each row 
+- Null operators :
+	- var t = a ?? b; => var t = a!=null ? a : b;
+	- var t  ??= a; => if(t is not null) t= a; => t = t ?? a;
+- expresions : lines of code that return a value *
+- 

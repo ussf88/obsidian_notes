@@ -1,3 +1,114 @@
+# Pourquoi Margo
+Margo est un cabinet de conseil en technologies et transformation créé il y a une vingtaine d'années, présent à Paris, Londres, avec un positionnement très marqué sur l'excellence technique et les environnements exigeants, notamment en **finance de marché** auprès des grandes banques d'investissement.
+
+Ce que j'ai retenu de votre approche, c'est que vous fonctionnez moins comme une ESN généraliste que comme un cabinet orienté expertise. J'ai aussi vu que vous accordez beaucoup d'importance aux projets techniques ambitieux et à la montée en compétence continue de vos consultants.
+
+**D'abord, la continuité métier :**  Rejoindre Margo, c'est l'opportunité de continuer à travailler sur des missions à forte valeur ajoutée au cœur des grandes instituent financiers francaise.
+
+**Ensuite, l'environnement technique :** je cherche un cabinet où la technique est prise au sérieux et où l'on est entouré de profils seniors exigeants 
+
+**Enfin, mon projet d'évolution vers Paris :** c'est une étape mûrement réfléchie dans ma carrière pour me rapprocher directement des équipes et des centres de décision en finance de marché
+ 
+#  SALAIRE 
+Aujourd’hui, je suis surtout intéressé par le projet, le contexte finance de marché et la possibilité de construire UN  projet de mobilité vers la France. Concernant la rémunération, compte tenu de mon expérience  FOCNTIELLE ET TECHNIQUE, je me positionnerais autour de 49–52K€ brut annuel. Après, je reste ouvert à discuter en fonction du poste, des responsabilités et du package global.
+
+--- votre minimum.
+
+Je préfère raisonner en termes de cohérence globale du package plutôt que de fixer un minimum 
+
+# Grands Defis de project
+complexité focntionelle, grand voluem de données, des servicesd qui ne sont pas scalable comme l'Assigner
+# Projet Ideal :
+finance de marché  + challenges , tehcniques , derniére technologie , opentelemtry , cloud 
+
+# **Quel est votre projet d'immigration en France ?**
+
+C'est un projet auquel je réfléchis depuis quelque temps. Après cinq ans d'expérience professionnelle au Maroc, dont près de trois ans en finance de marché, j'aimerais donner un nouvel élan à ma carrière en France.
+Comme je l'ai expliqué, la France offre un écosystème particulièrement intéressant dans mon domaine, avec une grande diversité de projets et de perspectives d'évolution.
+
+ Mon objectif n'est pas simplement de venir travailler en France pendant quelques années, mais plutôt de m'y installer durablement et d'y construire la suite de ma carrière, aussi bien sur le plan professionnel que personnel.
+
+## **Question 21.** Quelles sont, selon vous, vos trois principales qualités professionnelles et quels sont vos axes d'amélioration ?
+### **Tes trois qualités**
+
+- **Rigueur et assiduité** : respect des engagements et sens des responsabilités.
+    
+- **Capacité d'apprentissage et d'adaptation** : évolution technique et fonctionnelle.
+    
+- **Esprit d'équipe** : communication, mentorat et partage de connaissances.
+### defaults :
+**1. Capacité de synthèse**
+
+- Tendance à donner trop de détails techniques.
+    
+- Difficulté à évaluer le niveau de détail attendu par l'interlocuteur.
+    
+- Apprendre à aller à l'essentiel.
+
+- Adapter ma communication à mon interlocuteur.
+    
+
+**2. Gestion des imprévus**
+
+- J'accorde beaucoup d'importance à la planification et à l'anticipation, donc quand un imprévu vient casser le déroulé prévu, j'ai naturellement un premier réflexe de frustration. Avec l'expérience, j'ai appris à ne pas rester figé sur le plan initial : je prends un moment pour évaluer l'impact réel, je revois l'ordre des priorités avec l'équipe pour sécuriser l'essentiel
+    
+
+**3. Savoir solliciter les autres au bon moment**
+
+- Tendance à vouloir résoudre les problèmes par moi-même.
+    
+- Parfois passer trop de temps à chercher une solution avant de demander un autre avis.
+    
+## **Question 22.** Qu'est-ce qui vous distingue des autres développeurs C#/.NET ayant un niveau d'expérience similaire au vôtre ?
+
+- Expérience fonctionnelle en finance de marché.
+    
+- Traitement de gros volumes de données.
+    
+- Expérience du cycle de développement jusqu'à la production.
+    
+- Responsabilités de Release Management.
+    
+- Mentorat et partage de connaissances.
+    
+- Communication avec les équipes métier.
+    
+- Expérience dans des environnements internationaux.
+    
+- Curiosité technique, même en dehors du travail.
+
+## **9. Quels sont vos critères principaux dans le choix de votre prochain employeur ?**
+
+- Projets présentant un véritable intérêt technique et fonctionnel.
+    
+- Environnement favorisant l'apprentissage et le partage de connaissances.
+
+- Perspectives d'évolution à moyen et long terme.
+
+- Transparence dans les échanges.
+## **10. Comment vous projetez-vous professionnellement dans les trois à cinq prochaines années ?**
+
+**Dans trois ans :**
+
+- Un rôle de Senior Software Engineer en finance de marché.
+    
+- Une expertise technique et fonctionnelle plus approfondie.
+    
+- Davantage d'autonomie et de responsabilités.
+    
+- Une contribution aux choix techniques du projet.
+    
+
+**Dans cinq ans :**
+
+- Évoluer vers un rôle de Tech Lead.
+    
+- Participer aux décisions architecturales.
+    
+- Accompagner les autres développeurs.
+    
+- Tout en conservant un rôle actif dans le développement.
+
 ## **1. Pourquoi souhaitez-vous quitter Société Générale ?**
 
 - Près de trois ans chez Société Générale.
@@ -104,37 +215,6 @@
 - Mise en production réussie.
     
 - Combinaison d'enjeux techniques, fonctionnels et réglementaires.
-## **9. Quels sont vos critères principaux dans le choix de votre prochain employeur ?**
-
-- Projets présentant un véritable intérêt technique et fonctionnel.
-    
-- Environnement favorisant l'apprentissage et le partage de connaissances.
-
-- Perspectives d'évolution à moyen et long terme.
-
-- Transparence dans les échanges.
-## **10. Comment vous projetez-vous professionnellement dans les trois à cinq prochaines années ?**
-
-**Dans trois ans :**
-
-- Un rôle de Senior Software Engineer en finance de marché.
-    
-- Une expertise technique et fonctionnelle plus approfondie.
-    
-- Davantage d'autonomie et de responsabilités.
-    
-- Une contribution aux choix techniques du projet.
-    
-
-**Dans cinq ans :**
-
-- Évoluer vers un rôle de Tech Lead.
-    
-- Participer aux décisions architecturales.
-    
-- Accompagner les autres développeurs.
-    
-- Tout en conservant un rôle actif dans le développement.
 
 ## **12. Vous considérez-vous actuellement comme un Senior Software Engineer ?**
 
@@ -310,85 +390,4 @@ dev verifications personel => pr reviews => sonarqube => test unitare => cicd te
 désacord sur la solution a implmenté pour resoudre le probleme de recurring job pour avoir le status 
 ## **Question 20.** Pouvez-vous me parler d'une erreur ou d'un échec professionnel et de ce que vous en avez appris ?
 release sans anticipation 
-## **Question 21.** Quelles sont, selon vous, vos trois principales qualités professionnelles et quels sont vos axes d'amélioration ?
-### **Tes trois qualités**
 
-- **Rigueur et assiduité** : respect des engagements et sens des responsabilités.
-    
-- **Capacité d'apprentissage et d'adaptation** : évolution technique et fonctionnelle.
-    
-- **Esprit d'équipe** : communication, mentorat et partage de connaissances.
-### defaults :
-**1. Capacité de synthèse**
-
-- Tendance à donner trop de détails techniques.
-    
-- Difficulté à évaluer le niveau de détail attendu par l'interlocuteur.
-    
-- Apprendre à aller à l'essentiel.
-
-- Adapter ma communication à mon interlocuteur.
-    
-
-**2. Gestion des imprévus**
-
-- Importance accordée à la planification.
-    
-- Frustration lorsque les choses ne se passent pas comme prévu.
-    
-- Apprendre à prendre davantage de recul.
-    
-- Revoir les priorités en fonction des circonstances.
-    
-
-**3. Savoir solliciter les autres au bon moment**
-
-- Tendance à vouloir résoudre les problèmes par moi-même.
-    
-- Parfois passer trop de temps à chercher une solution avant de demander un autre avis.
-    
-## **Question 22.** Qu'est-ce qui vous distingue des autres développeurs C#/.NET ayant un niveau d'expérience similaire au vôtre ?
-
-- Expérience fonctionnelle en finance de marché.
-    
-- Traitement de gros volumes de données.
-    
-- Expérience du cycle de développement jusqu'à la production.
-    
-- Responsabilités de Release Management.
-    
-- Mentorat et partage de connaissances.
-    
-- Communication avec les équipes métier.
-    
-- Expérience dans des environnements internationaux.
-    
-- Curiosité technique, même en dehors du travail.
-
-# Pourquoi Margo
-MARGO a été créé en 2005. Au début, l'entreprise s'est surtout concentrée sur la finance de marché : le trading, les différents services des salles de marché et la gestion des risques, avec des systèmes très importants où il ne faut pas d'erreur. Ensuite, elle a élargi ses domaines à la data, au cloud, à l'IA et au développement logiciel. Elle est présente notamment à Paris, Londres et Varsovie. Ce qui se démarque chez vous, c'est que vous êtes très spécialisés et très exigeants sur le plan technique, pour des systèmes complexes où il faut être fiable et rapide.
-
-Ce qui m'intéresse chez Margo, c'est surtout le positionnement sur des projets notamment dans la finance. Je cherche justement à poursuivre dans cet environnement. Et aussi le modèle de conseil m'intéresse aussi parce qu'il permet potentiellement de travailler sur plusieurs environnements 
- 
- 
- 
-#  SALAIRE 
-Aujourd’hui, je suis surtout intéressé par le projet, le contexte finance de marché et la possibilité de construire UN  projet de mobilité vers la France. Concernant la rémunération, compte tenu de mon expérience  FOCNTIELLE ET TECHNIQUE, je me positionnerais autour de 48–52K€ brut annuel. Après, je reste ouvert à discuter en fonction du poste, des responsabilités et du package global.
-
---- votre minimum.
-
-Je préfère raisonner en termes de cohérence globale du package plutôt que de fixer un minimum 
-
-# Grands Defis de project
-complexité focntionelle, grand voluem de données, des servicesd qui ne sont pas scalable comme l'Assigner
-# Projet Ideal :
-finance de marché  + challenges , tehcniques , derniére technologie , opentelemtry , cloud 
-
-# **Quel est votre projet d'immigration en France ?**
-
-C'est un projet auquel je réfléchis depuis quelque temps. Après cinq ans d'expérience professionnelle au Maroc, dont près de trois ans en finance de marché, j'aimerais donner un nouvel élan à ma carrière en France.
-Comme je l'ai expliqué, la France offre un écosystème particulièrement intéressant dans mon domaine, avec une grande diversité de projets et de perspectives d'évolution.
-
- Mon objectif n'est pas simplement de venir travailler en France pendant quelques années, mais plutôt de m'y installer durablement et d'y construire la suite de ma carrière, aussi bien sur le plan professionnel que personnel.
-
-Je me suis également renseigné sur les démarches administratives liées à cette mobilité, et je suis conscient des différentes étapes nécessaires pour concrétiser ce projet.
