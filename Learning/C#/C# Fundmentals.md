@@ -190,3 +190,31 @@ class Stock
   - lambda expression :
 	  - a lamnda that captures an outer var is called a closure 
 	  - Captured variables are evaluated when the delegate is actually invoked, not when the variables were captured
+  - Enumeration 
+	  - Enumerator is a cursor **object** that's let you go fowrard into the elemnts , it has a Current filed and a bool MoveNext() to move the cursor , whne you reach the end it returns false
+	  - en Enumerable is a class that has a method called GetEnumeartor that return an Enumerator that you can use to enumrate the values in that Enumerable 
+	  - ![[Pasted image 20261216152603.png]]
+	  - an iterator is a method that use yield return and can be used to generate an IEnumerable
+		  - each time you use yield return a value is returned and the stateb is preserved , next call the executon resume from the next line 
+		  - yield break end the method 
+- Nullable Value types :
+	- in value types to represtn nonexistant value we can switch to using nullable type and get access to null 
+	- T? => Nullable`<T>` which is a lghtweight strcut with 2 imporant memebers , Value and HasValue bool  
+- Nullable Refrence Types : 
+	- Whereas nullable value types bring nullability to value types, nullable reference types do the opposite. When enabled, they bring (a degree of) non-nullability to reference types, with the purpose of helping to avoid NullReferenceExceptions
+	- After being enabled, the compiler makes non-nullability the default: if you want a reference type to accept nulls without the compiler generating a warning, you must apply the ? suffix to indicate a nullable reference type
+- Records :A record is a special kind of class or struct that’s designed to work well with immut able (read-only) data.
+	- also useful in creating types that just combine or hold data
+	- by default a record is a class , to make it a struct use record struct MyRecord {}
+	- record overloads euqality functions to have equality based on fields
+	- ![[Pasted image 20261216160213.png]]
+	- non destrctive mutation 
+		- Point p1 = new Point (3, 3); Point p2 = p1 with { Y = 4 };
+- Patterns :
+	- ![[Pasted image 20261216160851.png]]
+	- ![[Pasted image 20261216161053.png]]
+	- ![[Pasted image 20261216161107.png]]
+- Attributes :
+	- An attribute is defined by a class that inherits (directly or indirectly) from the abstract class System.Attribute.
+	- `[AnAttribute]` 
+	- they can have paramters like `[Route(...)]`

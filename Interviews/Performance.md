@@ -139,3 +139,5 @@ rabitmq
 idisposable
 GC
 finilizers
+string interning and stirng pool
+CI CD teamcity 
