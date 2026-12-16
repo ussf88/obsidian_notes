@@ -131,3 +131,11 @@ Les index alignés facilitent également le **Partition Switching**.
 # Tests
 # agilité scurm po 
 # fin collat
+# tower of hanoi 
+design patterns
+solid dry kiss
+archtectures
+rabitmq
+idisposable
+GC
+finilizers

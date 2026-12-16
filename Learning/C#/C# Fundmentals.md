@@ -30,5 +30,163 @@
 - Null operators :
 	- var t = a ?? b; => var t = a!=null ? a : b;
 	- var t  ??= a; => if(t is not null) t= a; => t = t ?? a;
-- expresions : lines of code that return a value *
-- 
+- expresions : lines of code that return a value 
+- modifiers 
+	- access modifiers : 
+		- internal : wihtin same assembly 
+		- protected : class and subclasses 
+		- protected internal : protected union internal 
+		- private protected : internal intersect protected 
+	- inheritence 
+		- new : hiding happens whenever a derived class declares a member (field, method, property, etc.) with the **same name** as a member in a base class, **without** overriding it
+		- override : ovverides a virtual method, shoudl be used also when implemting an abstract method in an abstract clas s, interfaces don't use it tho when impelting their memebrs
+		- sealed ovveride : same as ovveride but end the chain of polymorphism
+		- virtual: declare a new overradable method 
+	- readonly : field can only be set at declaration or inside constrctor and can't be reaasigned later 
+	- const : the value has to be determined at compile time 
+	- volatile 
+- Runtime vs Compiletime type :
+	- Base c = new Derived();
+	- 1- the object on the heap is of type Derived , the pointer see it from a Base type
+	- 2- compile time type is Base , Runtime type is Derived
+	- 3- therefore you can't call any memebrs that's not defined in Base (even if defined on dervied) in the code because it's compile time , you tho using reflections call it cause it resolves at runtime
+	- 4- polymorphism with vairtual and oveeride will call Dervied type methods and props
+	- hiding will call base type methods and props
+	- this doesn't apply to field all of them are accseed from the base type 
+- Method signature is comprimised from :
+	- method name
+	- number of params and their type
+	- generic type
+	- order of params
+	- ref out in 
+- unmodifiable properties:
+	- public int a {get;} => no set , not assignable at all outside type , assignable inside ctor
+	- public int a {get; set;} => private set , can only be set inside class anywhere inside it but not outside
+	- public int a {get; init } => init , can only be set during ctor or object intizilaition afterwards become readonly, can add a required modifer to make it required 
+- indexers : 
+	- ![[Pasted image 20261215215923.png]]
+- static ctor : called once per type when the first instance of it is ccreated , used to intilize static memebers
+- static class : only static memebers , can't be isnatcited nor subclassed
+- Finalizers are class-only methods that execute before the garbage collector reclaims the memory for an unreferenced object. The syntax for a finalizer is the name of the class prefixed with the ~ symbol: ~MyClass() { ..}
+- Downcast : to cast an object from base class to subclass
+	- explciit : Sub a =(Sub) d; ( can throw if  d not siutable type)
+	- as : evalutes to null if downcast doesn't succsed instead of throwing Sub a = d as Sub;
+	- is : returns a bool to say if the cast will succsed , can also store the down cast result in a vairblae : if (d is Sub a) {...}
+- inheritance and function call :
+	- overloaded method with type like Base type and child type will use the most speicific type but taht's resolved **at compile time** aka
+	- 
+	  ```c#
+	  static void Foo (Asset a) { } 
+	  static void Foo (House h) { }
+	  House h = new House (...); 
+	  Foo(h); // Calls Foo(House)
+	  Asset a = new House (...); 
+	  Foo(a); // Calls Foo(Asset)
+	  ```
+  - struct 
+	  - are value type and don't support inheritance
+	  - readonly struct enforce all fields to be read only
+	  - a ref struct is a struct that can never live on the heap , only on stack , this is acheived through prohibintg you from placing it in the heap , so no array of ref structs no ref struct as part of a class tec
+  - **Encapsulation** is bundling **data (state)** and **operations (methods/accessors)** that act on that data into a single unit (like a `class` or `struct`), while **controlling access** to internal details so external code can't put the object into an invalid state.
+  - An interface is similar to a class, but only specifies behavior and does not hold state (data)
+	  -  different from an abstract class by 
+		  - supporting multi implemantation
+		  - can't have instance fields ( can have static fields tho lol)
+		  - can't have constrctors
+	  - an **implemenetd** interface memebr is by default sealed , must be marked virtual to be ovverridden 
+	  - default members  :
+		  - adds a default implementation to an interface member, making it optional to implement
+		  - to calla d efault memebr that's not implented on a class you need to have the refrnce be of type of that interface 
+  - Enums : 
+	  - value type that give you a selected range of values
+	  - a cominbale enum is an enum where a value can be a combination od defined values 
+	  - to use it we do [Flags] enum BorderSides { None=0, Left=1, Right=2, Top=4, Bottom=8 }
+	  - BorderSides leftRight = BorderSides.Left | BorderSides.Right;
+	  -  use bitwise operators such as | and &.
+	  - if (leftRight.HasFlag(BorderSides.Left)) // HasFalg is defined
+- Generics
+	- Constraints :
+	- ![[Pasted image 20261216004139.png]]
+	- when you want to cast a Gneric type variable to a known type use as 
+- Covariance :
+  - If Dog inherits from Animal => `X<Dog>` can be converted to `X<Animal>` :
+    - ways of converting are for example :
+      - taking `X<Dog>` as an argument for a method waiting for `X<Animal>`
+      - `X<Animal> x = xDog;`
+	  - only works when the type only produces T
+	- `out` keyword allows you to declare a covariant generic type and use the above features
+	- Only apply to Interfaces and Delegates not classes
+  - Contravariance :
+    - If Dog inherits from Animal => `X<Animal>` can be converted to `X<Dog>` :
+    - ways of converting are for example :
+      - taking `X<Animal>` as an argument for a method waiting for `X<Dog>`
+      - `X<Dog> x = xAnimal;`
+      - only works when the type only consumes T
+    - `in` keyword allows you to declare a contravariant generic type and use the above features
+	- Only apply to Interfaces and Delegates not classes
+- Invariant type consume and produce T like IList
+- Delegates :
+	- A delegate is an object that knows how to call a method
+	- A delegate type defines the kind of method that delegate instances can call
+	- ![[Pasted image 20261216132000.png]]
+	- delegate declares the type , using that type we can create instances
+	- Multicast Delegates All delegate instances have multicast capability. This means that a delegate instance can reference not just a single target method but also a list of target methods
+		- ![[Pasted image 20261216132633.png]]
+		- in the exmaple above , it's not a recrusive call where each method takes the result of the previous , it's mutiple method executing sequently and we only get the reuslt of the last , we prefer void methods in this case, all calls get the same inputs from the original ivoke since they're the same signature
+		- The - and -= operators remove the right delegate operand from the left delegate operand: d -= SomeMethod1;
+		- ![[Pasted image 20261216135608.png]]
+		- Func and Action are predefined delegate types 
+- Events
+	- ```c#
+var stock = new Stock();
+var s = new Subscriber();
+
+stock.CountChanged += s.CountChangedHandler;
+
+stock.Count = 12;
+stock.Count++;
+
+class CountChangedEventArgs : EventArgs
+{
+    public int Count { get; }
+
+    public CountChangedEventArgs(int count) => Count = count;
+}
+
+class Subscriber
+{
+    public void CountChangedHandler(object? sender, CountChangedEventArgs e)
+    {
+        Console.WriteLine($"Received count {e.Count}");
+    }
+}
+
+class Stock
+{
+    public event EventHandler<CountChangedEventArgs>? CountChanged;
+
+    private int _count;
+    public int Count
+    {
+        get => _count;
+        set
+        {
+            _count = value;
+            OnCountChanged(new CountChangedEventArgs(value));
+        }
+    }
+
+    protected virtual void OnCountChanged(CountChangedEventArgs e)
+    {
+        CountChanged?.Invoke(this, e);
+    }
+}
+	  ```
+	  - for event pattern we use 
+	  - event keyword to control only += and -= from outside
+	  - eventhanlder<> as the type of the broadcastring delegate ( and the susbribers delegate)
+	  - add a virtual On{Event} that calls the event 
+	  - inherit from EventArgs to pass the payload
+  - lambda expression :
+	  - a lamnda that captures an outer var is called a closure 
+	  - Captured variables are evaluated when the delegate is actually invoked, not when the variables were captured
