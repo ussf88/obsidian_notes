@@ -132,6 +132,7 @@ Les index alignés facilitent également le **Partition Switching**.
 # agilité scurm po 
 # fin collat
 # tower of hanoi 
+OOP with demonstartion and exmaples
 design patterns
 solid dry kiss
 archtectures
@@ -141,3 +142,16 @@ GC
 finilizers
 string interning and stirng pool
 CI CD teamcity 
+small desktop apps to collect health metrcis from vms in raina experience
+dapper
+DISADVANTGES OF SINGELTON AND OTHER STUFF
+profilers , verify peroformance
+Tests UT , and every test
+Locks and lock ona specific value , thread safe strctutres
+thread safety interlock
+thread sleep vs task delay vs etc ...
+conacellation tokens 
+
+
+
+

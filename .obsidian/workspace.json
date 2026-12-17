@@ -6,7 +6,6 @@
       {
         "id": "35066fb56d102657",
         "type": "tabs",
-        "dimension": 74.35897435897436,
         "children": [
           {
             "id": "d62f90b01fc135c1",
@@ -20,27 +19,6 @@
               },
               "icon": "lucide-file",
               "title": "C# Fundmentals"
-            }
-          }
-        ]
-      },
-      {
-        "id": "6347cd193264d59b",
-        "type": "tabs",
-        "dimension": 25.64102564102564,
-        "children": [
-          {
-            "id": "64cd5ee5c6097d6c",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Interviews/Performance.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Performance"
             }
           }
         ]
@@ -77,7 +55,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "tag:#agilité",
+                "query": "",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -196,27 +174,28 @@
   },
   "active": "d62f90b01fc135c1",
   "lastOpenFiles": [
-    "assets/Pasted image 20261216161107.png",
-    "assets/Pasted image 20261216161053.png",
-    "assets/Pasted image 20261216160851.png",
+    "assets/Pasted image 20261217153521.png",
+    "assets/Pasted image 20261217153222.png",
+    "assets/Pasted image 20261217152951.png",
+    "assets/Pasted image 20261217152845.png",
+    "assets/Pasted image 20261217151700.png",
+    "assets/Pasted image 20261217150951.png",
+    "assets/Pasted image 20261217150419.png",
+    "assets/Pasted image 20261217144831.png",
     "Interviews/Performance.md",
     "Learning/C#/C# Fundmentals.md",
-    "assets/Pasted image 20261216160213.png",
-    "assets/Pasted image 20261216152603.png",
-    "assets/Pasted image 20261216135608.png",
+    "assets/Pasted image 20261217143825.png",
+    "assets/Pasted image 20261217125124.png",
+    "assets/Pasted image 20261217125116.png",
+    "Learning/Stack VS Heap.md",
+    "Learning/Ressources.md",
+    "Learning/Stack VS Heap - FR.md",
     "Learning/Fin Collat.md",
-    "assets/Pasted image 20261216132633.png",
-    "assets/Pasted image 20261216132617.png",
-    "assets/Pasted image 20261216132000.png",
     "Learning/ASP.NET WEBAPI.md",
     "Interviews/message.md",
-    "assets/Pasted image 20261216004139.png",
-    "assets/Pasted image 20261215215923.png",
     "Interviews/Prez.md",
     "Interviews/HR Questions.md",
     "Interviews/Finance de Marché.md",
-    "Learning/Stack VS Heap - FR.md",
-    "Learning/Stack VS Heap.md",
     "Infine/Testing.md",
     "Learning/C#",
     "Infine/SQL.md",
@@ -230,7 +209,6 @@
     "Learning/Fundamentals of Backend.md",
     "Interviews",
     "Learning/Blazor french.md",
-    "Learning/Ressources.md",
     "Leetcode/to learn.md",
     "Untitled 3.md",
     "French/Archi.md",

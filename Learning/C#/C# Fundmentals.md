@@ -109,6 +109,9 @@
 	- ![[Pasted image 20261216004139.png]]
 	- when you want to cast a Gneric type variable to a known type use as 
 - Covariance :
+	- going from specific to generic 
+	- `IEnumerable<Aniaml> = IEnumerable<Dog>`
+	- 
   - If Dog inherits from Animal => `X<Dog>` can be converted to `X<Animal>` :
     - ways of converting are for example :
       - taking `X<Dog>` as an argument for a method waiting for `X<Animal>`
@@ -117,6 +120,8 @@
 	- `out` keyword allows you to declare a covariant generic type and use the above features
 	- Only apply to Interfaces and Delegates not classes
   - Contravariance :
+    - from Generic to specific
+    - `Action<Dog> = Action<Animal>`
     - If Dog inherits from Animal => `X<Animal>` can be converted to `X<Dog>` :
     - ways of converting are for example :
       - taking `X<Animal>` as an argument for a method waiting for `X<Dog>`
@@ -197,6 +202,7 @@ class Stock
 	  - an iterator is a method that use yield return and can be used to generate an IEnumerable
 		  - each time you use yield return a value is returned and the stateb is preserved , next call the executon resume from the next line 
 		  - yield break end the method 
+	  - ![[Pasted image 20261216213108.png]]
 - Nullable Value types :
 	- in value types to represtn nonexistant value we can switch to using nullable type and get access to null 
 	- T? => Nullable`<T>` which is a lghtweight strcut with 2 imporant memebers , Value and HasValue bool  
@@ -218,3 +224,90 @@ class Stock
 	- An attribute is defined by a class that inherits (directly or indirectly) from the abstract class System.Attribute.
 	- `[AnAttribute]` 
 	- they can have paramters like `[Route(...)]`
+- Char helpful methods :
+	- ![[Pasted image 20261216162736.png]]
+- String helpful methods :
+	- StringComparison.InvariantCultureIgnoreCase
+	- IndexOf is more powerful: it returns the first position of a given character or substring (or −1 if the substring isn’t found)
+	- StartsWith
+	- EndsWith
+- Querables :
+	- Instead of executing a C# lambda in memory, `Queryable.Where(...)` builds an **Expression Tree**—a data structure representing _what_ the code means (like `x => x.Age > 18` as a tree of nodes), not compiled IL code.
+	- Then the LINQ provider (like Entity Framework) reads that tree at runtime and translates it into a SQL `WHERE Age > 18` query so the **database** filters the rows instead of pulling the whole table into memory first.
+	- Linq method have 2 defitions , one local for ineumrable that takes delegates and one for queryable that takes epxression trees
+- Linq Methods:
+	- `SelectMany` flattens only **one** level of nesting per call, it takes a selector tat for each elemnt yields a collection , that collection is falletend with the rest into one single collection 
+	- Join 
+		- ![[Pasted image 20261216225628.png]]
+		- GroupJoin : left join with grouping for left record {right matchign records}
+	- GroupBy ; returns a list of gorupings , a grouping is a collection that you can enumrate and use linq on that also has a peorperyt key 
+		- ![[Pasted image 20261216230613.png]]
+
+# Unmanaged resources 
+- **Unmanaged** means it lives _outside_ the GC's world, so the GC doesn't know it exists and will never clean it up for you. Strictly speaking, these are called unmanaged **resources**
+- ### What kinds of resources?
+	- **Operating system handles:** files, sockets, pipes, threads, window handles
+	- **Database connections** (a real connection held open on the server)
+	- **Native memory:** memory allocated by C/C++ libraries, or by you via `Marshal.AllocHGlobal`
+	- **GDI/graphics objects:** brushes, bitmaps in `System.Drawing`
+	- **Anything from a native DLL** you call through P/Invoke
+- C#’s using statement provides a syntactic shortcut for calling Dispose on objects that implement IDisposable, using a try/finally block
+- ![[Pasted image 20261216232636.png]]
+- ![[Pasted image 20261216232831.png]]
+- ![[Pasted image 20261216233018.png]]
+- ![[Pasted image 20261216233355.png]]
+- when to use gc,filize again 
+	- ![[Pasted image 20261216233931.png]]
+	
+	
+	
+# Threading
+- A thread is an execution context that can proceed independently of others.
+- Each thread runs within an operating system process
+- MultiThreading is using mutiple threads in one process , irrelvant if they run sepeartly or in parallel
+- Concurency is having tasks progress at the same time either by context switching or by having some sort of paralelsim 
+- paralelsim is tasks running at exactly the same time , in paralel , it can come form multiple threads, multiple processes, SIMD, GPUs
+- ![[Pasted image 20261217015429.png]]
+- in the xampel above , thread creates a forgournd thread, so main thread continues running but process won't exit untill all forgorund threads finish , regardless if we have a join or no 
+- ![[Pasted image 20261217021238.png]]
+- ![[Pasted image 20261217015929.png]]
+- ![[Pasted image 20261217021423.png]]
+- The pool is only used when you go through pool APIs: `Task.Run`, `ThreadPool.QueueUserWorkItem`, `Parallel.For`, `async/await` continuations, timers.
+- task.run => all threadpool resposbility  
+- parralel.for => thread pool + current thrterad participates
+- since Task.Run() runs on a different thread geenrally , it is multithreading , doesn't mean paralel or concurrent tho
+- ## Tasks
+- ![[Pasted image 20261217115357.png]]
+- A **Task** is an easier, higher-level tool than a raw thread. ( it' multithreading btw)
+	1. **It's an abstraction.** A task represents "some work in progress". It may run on a thread, or it may not need one at all (for example, while waiting for a network response).
+	2. **You can chain tasks.** With continuations ("when this finishes, do that"), you can combine tasks without writing waiting logic by hand.
+	3. **It's fast to start.** Tasks run on the thread pool, which reuses existing threads instead of creating a new one every time.
+	4. isn't thread blocking on i/o bound 
+- Tasks use pooled threads by default, which are background threads. This means that when the main thread ends, so do any tasks that you create
+- You can obtain the result later by querying the Result property. If the task hasn’t yet finished, accessing this property will block the current thread until the task finishes
+- ![[Pasted image 20261217120817.png]]
+- ![[Pasted image 20261217121327.png]]
+- ![[Pasted image 20261217122713.png]]
+- **Synchrone :** l'appelant **attend** que l'opération soit terminée avant de continuer. Le code s'exécute ligne par ligne, et chaque ligne bloque la suivante.
+- **Asynchrone :** l'appelant **lance** l'opération, puis **continue** son travail sans attendre. Le résultat est récupéré plus tard, quand l'opération se termine.
+- `ValueTask<T>` is a **struct** version of `Task<T>`, designed to avoid allocating a task object when the result is often available immediately,Many async methods often finish synchronously, for example a cache hit
+- ![[Pasted image 20261217125124.png]]
+- Task.WhenAny returns a task that completes when any one of a set of tasks complete.
+- Task.WhenAll returns a task that completes when all of the tasks that you pass to it complete.
+- ![[Pasted image 20261217150951.png]]
+- ## Synchronization 
+- Synchronization is particularly important when multiple threads access the same data
+- ![[Pasted image 20261217143825.png]]
+- Exclusive 
+	- lock ( refrence type private field usually an object){...} // only one thread at a time
+- ![[Pasted image 20261217144831.png]]
+- Non Exclusive : The nonexclusive locking constructs serve to limit concurrency. In this section, we cover semaphores and read/writer locks, and also illustrate how the SemaphoreSlim class can limit concurrency with asynchronous operations
+	- ![[Pasted image 20261217150419.png]]
+- if we have an expensive field that we only wanna intilize when it's requested ( and if ) for the first time , we could do something liek this ( with added thread safety)
+	- ![[Pasted image 20261217151700.png]]
+	- ``Lazy<T>`` give you that with Lazy _expensive = new Lazy (() => new Expensive(), true); true to singify thread safe 
+- ![[Pasted image 20261217152845.png]]
+- ![[Pasted image 20261217152951.png]]
+- to Handle an AggregateExcpetion , you check the innerexcpetions 
+	- ![[Pasted image 20261217153222.png]]
+- ![[Pasted image 20261217153521.png]]

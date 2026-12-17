@@ -401,5 +401,6 @@ The .NET Garbage Collector is based on an observation called the _generational h
 	- Normally, the GC is allowed to move managed objects during compaction. But a **pinned object** cannot be moved while it is pinned.
 	- The Pinned Object Heap (POH) is a special area for certain explicitly allocated pinned objects.
 - Next Gen GC is often triggered when an allocation requirement isn't satisified by current Gen GC or if next GEN1 has so many survivros now 
-
+- calling System.GC.Collect wakes up the GC // by default gen 2 collect
+- collection gen 0 more frequent than gen 1 wihci is more frequent than gen 2
 # 8 - Casting
