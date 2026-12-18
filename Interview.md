@@ -8,21 +8,7 @@ public class MyClass{}
 select * from users;
 ```
 
-OOP principles : 
-Encapsulation : 
-	- hiding implementation through access modifiers 
-	- binding data and behaviour through classes
-Abstraction :
-		- **Cache la complexité d’utilisation**
-	- Abstraction means showing **only the essential features** and hiding complex implementation details
-	- - through iunterfaces and abstract classes
-Inheritance : 
-	- Reuse and extend existing classes to reusing code and extending or modifying behavior.
-Polymorphism :
-	- Polymorphism means “many forms.”  
-	- The same method name can behave differently depending on the object that’s calling it.
-	-  **Compile-time polymorphism** → _Method overloading_ (same name, different parameters)
-	- Runtime polymorphism → _Method overriding_ (via inheritance + `virtual`/`override`)
+
 - ### `IDisposable` vs `IAsyncDisposable`
 
 	- **`IDisposable`** → for **synchronous** cleanup.

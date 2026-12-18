@@ -61,7 +61,7 @@
 	- ref out in 
 - unmodifiable properties:
 	- public int a {get;} => no set , not assignable at all outside type , assignable inside ctor
-	- public int a {get; set;} => private set , can only be set inside class anywhere inside it but not outside
+	- public int a {get; private set;} => private set , can only be set inside class anywhere inside it but not outside
 	- public int a {get; init } => init , can only be set during ctor or object intizilaition afterwards become readonly, can add a required modifer to make it required 
 - indexers : 
 	- ![[Pasted image 20261215215923.png]]
@@ -87,7 +87,7 @@
 	  - are value type and don't support inheritance
 	  - readonly struct enforce all fields to be read only
 	  - a ref struct is a struct that can never live on the heap , only on stack , this is acheived through prohibintg you from placing it in the heap , so no array of ref structs no ref struct as part of a class tec
-  - **Encapsulation** is bundling **data (state)** and **operations (methods/accessors)** that act on that data into a single unit (like a `class` or `struct`), while **controlling access** to internal details so external code can't put the object into an invalid state.
+
   - An interface is similar to a class, but only specifies behavior and does not hold state (data)
 	  -  different from an abstract class by 
 		  - supporting multi implemantation
@@ -96,7 +96,7 @@
 	  - an **implemenetd** interface memebr is by default sealed , must be marked virtual to be ovverridden 
 	  - default members  :
 		  - adds a default implementation to an interface member, making it optional to implement
-		  - to calla d efault memebr that's not implented on a class you need to have the refrnce be of type of that interface 
+		  - to call a default member that's not implemented on a class you need to have the refence be of type of that interface 
   - Enums : 
 	  - value type that give you a selected range of values
 	  - a cominbale enum is an enum where a value can be a combination od defined values 
@@ -306,8 +306,102 @@ class Stock
 - if we have an expensive field that we only wanna intilize when it's requested ( and if ) for the first time , we could do something liek this ( with added thread safety)
 	- ![[Pasted image 20261217151700.png]]
 	- ``Lazy<T>`` give you that with Lazy _expensive = new Lazy (() => new Expensive(), true); true to singify thread safe 
+- Interlock is a special class for common increment and crement that need to be thread safe , no need for  a lock
 - ![[Pasted image 20261217152845.png]]
 - ![[Pasted image 20261217152951.png]]
 - to Handle an AggregateExcpetion , you check the innerexcpetions 
 	- ![[Pasted image 20261217153222.png]]
 - ![[Pasted image 20261217153521.png]]
+
+# OOP
+OOP principles : 
+Encapsulation : 
+	- hiding implementation through access modifiers  init , private set
+	- binding data and behaviour through classes/strcuts etc
+Abstraction :
+		- **Cache la complexité d’utilisation**
+	- Abstraction means showing **only the essential features** and hiding complex implementation details
+	- - through iunterfaces and abstract classes
+Inheritance : 
+	- Reuse and extend existing classes to reusing code and extending or modifying behavior.
+Polymorphism :
+	- Polymorphism means “many forms.”  
+	- The same method name can behave differently depending on the object that’s calling it.
+	-  **Compile-time polymorphism** → _Method overloading_ (same name, different parameters)
+	- Runtime polymorphism → _Method overriding_ (via inheritance + `virtual`/`override`)
+	- interfaces
+	- Generics
+
+# Design Patterns
+## Creational
+
+### Singleton 
+![[Pasted image 20261217205438.png]]
+uses :
+- **Logger:** one sink, one file handle.
+- **Configuration / settings:** loaded once, read everywhere.
+- **In-memory cache** shared across requests.
+disadvantges :
+- Hard to unit Test.
+- scaling
+- global state 
+
+### Factory ( simple)
+![[Pasted image 20261217210902.png]]
+
+## Behavioral
+### Strategy
+Define a family of interchangeable algorithms, put each behind a common interface, and let the client choose which one to use
+used to not violate Open/Closed principal
+![[Pasted image 20261217204710.png]]
+
+### Observer
+One object (the **subject**, or publisher) keeps a list of other objects (the **observers**, or subscribers) and **notifies them automatically** when something happens. The subject doesn't know or care what the observers do with the notification.
+
+It's a **one-to-many** relationship: one change, many reactions, with loose coupling.
+- solves this issue
+- ![[Pasted image 20261217211328.png]]
+- in c# implemnetd with events 
+- ![[Pasted image 20261217211347.png]]
+
+## Strctural
+### Decorator 
+**Add behavior to an object by wrapping it** in another object that has the **same interface**
+solves : using inheritance to extend behavior
+how : by using mplemting and interfac and taking the object in compsition, 
+![[Pasted image 20261217214520.png]]
+### Adapter : 
+like an adapater , adapt an interface that you can't use by wrapping it (compsotion) and implemting the interfcae you want 
+
+### Repository
+It separates **business logic** from **data access**.
+Advatnges :
+- Isolating the domain from the persistence technology.
+- Making business logic **unit-testable**.
+disadvantges:
+	**A redundant layer over EF Core.** `DbContext` is already a repository and Unit of Work. Wrapping it adds classes and indirection with little gain, and many developers (and Microsoft's own docs, depending on context) question it for that reason.
+
+# SOLID
+- S: Single Responsibility Principle
+- Open/Closed Principle :  Software entities should be **open for extension, closed for modification**
+	- Siwtch on Paymenst
+	- Fixed with startegy pattern 
+- Liskov Substitution Principle : Objects of a subclass must be usable **anywhere the base class is expected**
+	- example : Bird, Pneguin 
+	- fix with interfaces Ifly
+- Interface Segregation Principle : Clients shouldn't be forced to depend on methods **they don't use**. Prefer several small, specific interfaces over one fat one.
+	- ![[Pasted image 20261217215931.png]]
+- Dependency Inversion : High-level modules shouldn't depend on low-level modules. **Both should depend on abstractions.**
+	- violation 
+	- ![[Pasted image 20261217220322.png]]
+	- OrderService ( bsuiness so high level) depeends on sql service ( low level detail)
+	- fix : abstract the sql, email part , both should depend on that asbtraction
+	- ![[Pasted image 20261217220612.png]]
+- ### What IoC means
+
+> Your code doesn't control the flow or the creation of things. **A framework or outside party does, and calls your code.**
+
+# Additional 
+## CQRS (rapidly)
+
+**Command Query Responsibility Segregation**: use **separate models** for **writing** and **reading** data.
