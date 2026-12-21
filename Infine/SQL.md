@@ -115,7 +115,7 @@ A JOIN combines rows from two tables based on a relationship.
     
 
 ---
-
+![[Pasted image 20261218021118.png]]
 ## ⚠️ LEFT JOIN — WHERE vs ON
 
 _This concept is frequently asked in interviews._
@@ -217,9 +217,9 @@ After `COMMIT`, data is saved even if the server crashes.
 
 ## Transaction Code & Error Handling
 
-SQL
 
-```
+
+```sql
 -- Start the transaction block
 BEGIN TRANSACTION
 BEGIN TRY -- @@TRANCOUNT increases by 1
@@ -239,9 +239,8 @@ END CATCH
 
 Savepoints act like checkpoints inside a transaction.
 
-SQL
 
-```
+```sql
 BEGIN TRANSACTION
 BEGIN TRY
     INSERT INTO Users (UserName, Email)

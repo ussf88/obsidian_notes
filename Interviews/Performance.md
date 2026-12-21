@@ -134,7 +134,7 @@ Les index alignés facilitent également le **Partition Switching**.
 # fin collat
 # tower of hanoi 
 
-
+Blazor
 
 
 

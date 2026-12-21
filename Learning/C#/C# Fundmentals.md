@@ -316,7 +316,7 @@ class Stock
 # OOP
 OOP principles : 
 Encapsulation : 
-	- hiding implementation through access modifiers  init , private set
+	- hiding state through access modifiers  init , private set
 	- binding data and behaviour through classes/strcuts etc
 Abstraction :
 		- **Cache la complexité d’utilisation**

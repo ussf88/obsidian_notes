@@ -8,6 +8,7 @@
 - ### 9. TDD in brief
 
 **Red → Green → Refactor:** write a failing test, write the minimum code to pass, then clean up. Benefits are design pressure toward testable code and a safety net. Be honest in the interview: you can value TDD without applying it religiously to everything.
+BDD more toward metier
 # Integration Tests
 **What:** test that **several real components work together**, typically your code plus a real piece of infrastructure (database, HTTP pipeline, message broker). Unit tests with mocks can't catch things like a wrong SQL mapping etc...
 how :
